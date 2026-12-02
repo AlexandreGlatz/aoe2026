@@ -5,10 +5,6 @@
 #include <map>
 #include <cstring>
 
-bool cmp(std::pair<int, int>& a, std::pair<int, int>& b)
-{
-    return a.second < b.second;
-}
 int main(int argc, char** argv)
 {
     std::fstream inputsFile(argv[1]);
